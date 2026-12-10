@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+streamlit>=1.37
